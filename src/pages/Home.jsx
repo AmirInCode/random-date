@@ -22,7 +22,7 @@ const Home = () => {
     timerRef.current = setTimeout(() => {
       setShowIdeas(false);
       timerRef.current = null;
-    }, 4000);
+    }, 8000);
   };
 
     return (

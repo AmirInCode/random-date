@@ -12,7 +12,7 @@ function IdeasSection() {
         />
       ))}
 
-      <button
+      {/* <button
         className="
           w-full
           rounded-2xl
@@ -29,7 +29,7 @@ function IdeasSection() {
         "
       >
         ایده‌های دیگه بده 🔄
-      </button>
+      </button> */}
     </section>
   );
 }
